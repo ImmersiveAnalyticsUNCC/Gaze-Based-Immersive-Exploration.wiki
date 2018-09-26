@@ -4,4 +4,4 @@ This project explores the head tracking function on the latest Microsoft HoloLen
 ![](https://github.com/ImmersiveAnalyticsUNCC/Gaze-Based-Immersive-Exploration/blob/master/images/example2.png)
 
 Publication:
-Gaze-directed Immersive Visualization of Scientific Ensembles, Eli Mahfound and Aidong Lu, Workshop on Immersive Analytics (collocated with ACM Interactive Surfaces & Spaces) (IV), 2016. 
+Gaze-directed Immersive Visualization of Scientific Ensembles, Eli Mahfound and Aidong Lu, Workshop on Immersive Analytics (collocated with ACM Interactive Surfaces & Spaces) (IV), 2016. [PDF](https://webpages.uncc.edu/alu1/papers/Ensemble-IV16.pdf)
